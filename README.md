@@ -102,7 +102,7 @@ I contributed across the shared team project and course labs. My documented and 
 
 ## Repository contents
 
-- [`docs/`](docs/) — project overview, architecture, stage descriptions, service scope, limitations and lessons learned.
+- [`docs/`](docs/) — project overview, architecture and stage descriptions.
 - [`diagrams/`](diagrams/) — editable Mermaid architecture and workflow diagrams.
 - [`evidence/`](evidence/) — evidence register, safe summaries and four redacted screenshots.
 - [`reports/`](reports/) — concise project and incident scenario summaries.
