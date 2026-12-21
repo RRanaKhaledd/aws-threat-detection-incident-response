@@ -1,0 +1,4 @@
+flowchart LR
+  A[Security event] --> B[Amazon EventBridge]
+  B -->|Matching rule| C[Amazon SNS topic]
+  C --> D[Email subscription]

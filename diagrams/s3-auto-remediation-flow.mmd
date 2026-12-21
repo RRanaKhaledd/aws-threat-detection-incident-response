@@ -1,0 +1,8 @@
+flowchart TD
+  A[Test S3 bucket becomes public] --> B[AWS Config evaluates bucket]
+  B --> C{Compliant?}
+  C -->|No| D[Remediation action]
+  D --> E[Systems Manager Automation]
+  E --> F[Restore Block Public Access]
+  F --> G[Verify object access is denied]
+  C -->|Yes| H[No remediation required]
