@@ -42,4 +42,4 @@ flowchart TB
 - EventBridge and SNS were configured for alert notification.
 - A separate S3 remediation exercise used AWS Config and Systems Manager Automation to restore bucket public-access protections.
 
-The diagram deliberately omits unverified implementation details and code-level automation. Refer to [service scope and evidence](service-scope-and-evidence.md).
+
