@@ -51,7 +51,6 @@ I configured this workflow: GuardDuty finding → EventBridge rule → SNS topic
 | Remediation workflow | AWS Systems Manager Automation |
 | Additional services discussed in project materials | Amazon Inspector, Amazon Macie, AWS Trusted Advisor, AWS Lambda, VPC Flow Logs, Elastic Load Balancing |
 
-The presence of a service in the table means it was covered in the project materials; it does not imply that every service was deployed or configured by every team member. See [service scope and evidence](docs/service-scope-and-evidence.md).
 
 ## Project workflow
 
