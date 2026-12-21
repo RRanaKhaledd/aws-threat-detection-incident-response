@@ -99,9 +99,6 @@ I contributed across the shared team project and course labs. My documented and 
 - Personally configuring an EventBridge rule and an SNS email notification.
 - Participating in shared work across the project's logging, detection, incident-response and automation stages.
 
-The presentation materials place the logging, retention, evidence-bucket and GuardDuty-to-email foundation work under Member 1. The team redistributed tasks when one assigned team role became vacant, so responsibilities were shared across the remaining members rather than being confined strictly to the original role split.
-
-**Coding disclosure:** I did not personally write the project's automation code. My contribution included AWS configuration, security-service exploration, analysis, documentation, evidence and shared implementation work.
 
 ## Repository contents
 
@@ -110,13 +107,6 @@ The presentation materials place the logging, retention, evidence-bucket and Gua
 - [`evidence/`](evidence/) — evidence register, safe summaries and four redacted screenshots.
 - [`reports/`](reports/) — concise project and incident scenario summaries.
 
-## Limitations and lessons learned
-
-- Broad lab permissions were used in parts of the learning environment. Production deployments should use least-privilege IAM policies and scoped roles.
-- Sample findings must be distinguished from real detections.
-- Evidence records should be complete, consistently timestamped, and independently verifiable.
-- Account IDs, access-key identifiers, IP addresses, resource names and other environment-specific values must be removed from public artefacts.
-- Service coverage and deployment status should be stated precisely; a design or playbook is not proof of a deployed control.
 
 ## Project information
 
